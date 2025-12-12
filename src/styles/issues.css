@@ -1,0 +1,106 @@
+/* ========================================
+   Issues Page Styles
+   ======================================== */
+
+.issues-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  padding: 8px 16px;
+  background: var(--white);
+  border: 2px solid var(--brown-100);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--brown-600);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.filter-tab:hover {
+  border-color: var(--brown-300);
+  background: var(--cream);
+}
+
+.filter-tab.active {
+  background: var(--brown-700);
+  border-color: var(--brown-700);
+  color: var(--cream);
+}
+
+.issue-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.issue-status.issued {
+  background: #E3F2FD;
+  color: #1565C0;
+}
+
+.issue-status.returned {
+  background: #E8F5E9;
+  color: var(--success);
+}
+
+.issue-status.overdue {
+  background: #FDECEA;
+  color: var(--danger);
+}
+
+.overdue-row {
+  background: #FFF8F7 !important;
+}
+
+.overdue-row:hover {
+  background: #FFEFED !important;
+}
+
+.fine-amount {
+  font-weight: 600;
+  font-family: 'Courier New', monospace;
+}
+
+.fine-amount.unpaid {
+  color: var(--danger);
+}
+
+.fine-amount.paid {
+  color: var(--success);
+}
+
+.issue-book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.issue-book-title {
+  font-weight: 500;
+  color: var(--brown-800);
+}
+
+.issue-book-author {
+  font-size: 12px;
+  color: var(--brown-400);
+}
+
+.date-cell {
+  white-space: nowrap;
+}
+
+.days-overdue {
+  font-size: 12px;
+  color: var(--danger);
+  margin-top: 2px;
+}

@@ -1,0 +1,75 @@
+/* ========================================
+   Members Page Styles
+   ======================================== */
+
+.member-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-indicator.active {
+  background: var(--success);
+}
+
+.status-indicator.inactive {
+  background: var(--danger);
+}
+
+.member-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--brown-400), var(--brown-600));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cream);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.member-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.member-name {
+  font-weight: 500;
+  color: var(--brown-800);
+}
+
+.member-email {
+  font-size: 13px;
+  color: var(--brown-400);
+}
+
+.membership-number {
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  background: var(--cream);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: var(--brown-600);
+}
+
+.expiry-date {
+  font-size: 13px;
+}
+
+.expiry-date.expired {
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.expiry-date.expiring-soon {
+  color: var(--warning);
+  font-weight: 500;
+}
